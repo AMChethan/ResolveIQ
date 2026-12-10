@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.*
+!.env.example
+resolveiq-frontend/.env
+resolveiq-frontend/.env.*
+!resolveiq-frontend/.env.example
+
+# Build outputs
+resolveiq/target/
+target/
+resolveiq-frontend/dist/
+resolveiq-frontend/dist-ssr/
+dist/
+build/
+
+# Dependencies
+resolveiq-frontend/node_modules/
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.apt_generated/
+.DS_Store
+Thumbs.db
+*.swp
